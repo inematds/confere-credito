@@ -1,0 +1,6 @@
+{
+  "tolerancia_valor": 0.01,
+  "tolerancia_dias": 0,
+  "alerta_acima": 100.00,
+  "aviso": "Dados e formato fictícios. Não é cálculo tributário nem layout oficial do Fisco."
+}
