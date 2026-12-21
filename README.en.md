@@ -10,7 +10,7 @@ Full guide (landing page and walkthrough) at **https://inematds.github.io/confer
 
 ## What it is
 
-You can check for yourself whether the credits you recorded for a client match the tax authority’s records and get an alert when they differ. The kit reads two spreadsheets (your firm’s records and a statement from the tax authority), applies seven rules defined in [SPEC.md](SPEC.md), and generates a report. It runs on your computer without AI or an internet connection. It requires Python 3.9 or later.
+You can check for yourself whether the credits you recorded for a client match the tax authority’s records and get an alert when they differ. The kit reads two spreadsheets (your firm’s records and a statement from the tax authority), applies seven rules defined in [SPEC.md](SPEC.md), and generates a report. It runs on your computer without AI or an internet connection. It requires Python 3.12 (the version it was tested with; later versions should work but were not tested).
 
 **The data is fictional and the format is made up.** The kit runs independently of the tax authority’s APIs and file formats. It illustrates the method with written rules, tests, and alerts. It leaves tax calculations to your existing workflow.
 

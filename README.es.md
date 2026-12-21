@@ -10,7 +10,7 @@ Guía completa (página de presentación y paso a paso): **https://inematds.gith
 
 ## Qué es
 
-Podrás comprobar por tu cuenta si los créditos que registraste para tu cliente coinciden con lo que muestra el Fisco y recibir una alerta cuando haya diferencias. El kit lee dos hojas de cálculo (la del despacho y un extracto del Fisco), aplica siete reglas escritas en [SPEC.md](SPEC.md) y genera un informe. Funciona en tu computadora, sin IA y sin internet. Requiere Python 3.9 o posterior.
+Podrás comprobar por tu cuenta si los créditos que registraste para tu cliente coinciden con lo que muestra el Fisco y recibir una alerta cuando haya diferencias. El kit lee dos hojas de cálculo (la del despacho y un extracto del Fisco), aplica siete reglas escritas en [SPEC.md](SPEC.md) y genera un informe. Funciona en tu computadora, sin IA y sin internet. Requiere Python 3.12 (la versión probada; las más nuevas deberían servir, sin prueba).
 
 **Los datos son ficticios y el formato es inventado.** El kit no usa las API ni los formatos del Fisco y no calcula tributos. Muestra el método en tres pasos: escribir la regla, probarla y emitir una alerta.
 

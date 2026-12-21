@@ -10,7 +10,7 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/confere-cr
 
 ## O que é
 
-Você vai conseguir conferir, sozinho, se os créditos que lançou para o cliente batem com o que o Fisco mostra, e receber um alerta quando não batem. O kit lê duas planilhas (a do escritório e um extrato do Fisco), aplica sete regras escritas na [SPEC.md](SPEC.md) e gera um relatório. Roda no seu computador, sem IA e sem internet. Precisa de Python 3.9 ou mais novo.
+Você vai conseguir conferir, sozinho, se os créditos que lançou para o cliente batem com o que o Fisco mostra, e receber um alerta quando não batem. O kit lê duas planilhas (a do escritório e um extrato do Fisco), aplica sete regras escritas na [SPEC.md](SPEC.md) e gera um relatório. Roda no seu computador, sem IA e sem internet. Precisa de Python 3.12 (testado; versões mais novas devem servir, sem teste).
 
 **Os dados são fictícios e o formato é inventado.** O kit não usa as APIs nem os layouts do Fisco e não calcula tributo. Ele mostra o método: regra escrita, teste, alerta.
 

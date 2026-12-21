@@ -300,7 +300,7 @@
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Seções"><a href="#jeitos">3 alertas</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a></nav>
+  <nav class="menu" aria-label="Seções"><a href="#jeitos">3 avisos</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
 </div></div>
 
@@ -316,10 +316,10 @@
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copiar o pedido e começar</a>
-<a class="btn ghost" href="#jeitos">Ver os 3 alertas</a>
+<a class="btn ghost" href="#jeitos">Ver os 3 tipos de aviso</a>
 </div>
 <ul class="fatos">
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis e aberto. Roda no seu computador, sem IA e sem internet.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis e aberto. O kit roda no seu computador, sem internet e sem inteligência artificial; uma IA só ajuda você a instalar.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Dados e formato fictícios: não usa as APIs do Fisco nem calcula imposto.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>11 testes passando, escritos a partir de uma especificação de uma página.</span></li>
 </ul>
@@ -338,8 +338,9 @@
 <li>os testes: cada linha da especificação vira um teste, para você mudar a regra sem medo.</li>
 </ul>
 <p class="mut">Precisa de Python e de duas planilhas. O exemplo que acompanha o kit é inventado.</p>
+<p class="mut"><strong>Palavras que aparecem aqui:</strong> GitHub é o site onde o kit fica guardado; README é o texto de apresentação do kit; SPEC.md é a especificação, a página que descreve cada regra; config.json é o arquivo com a tolerância (a diferença que você aceita sem avisar) e o limite de alerta (o valor a partir do qual o aviso ganha um sino); playbook é o passo a passo para construir o kit do zero.</p>
 <h2 style="margin-top:44px">De onde veio a ideia</h2>
-<p class="sub">O contador Roberto Dias Duarte publicou um carrossel sobre a arquitetura tecnológica da Reforma Tributária apresentada pelo Serpro em dezembro de 2026. Segundo o post, o projeto prevê 110 bilhões de registros por ano, 3.488 por segundo, com integração entre notas, pagamentos e apuração. O 4,4 petabytes por ano é uma estimativa do próprio autor, "em tese", e a inteligência artificial aparece no diagrama como "prevista", sem data. O post termina pedindo que o contador escolha um cliente, estude a regra, teste uma conciliação e meça o resultado. Este kit é esse primeiro exercício. Ele não é do autor nem do Serpro. <a href="https://www.instagram.com/p/DhAOznGn_NV/" target="_blank" rel="noopener">Post original no Instagram</a>.</p>
+<p class="sub">O contador Roberto Dias Duarte publicou um carrossel sobre a arquitetura tecnológica da Reforma Tributária apresentada pelo Serpro. Segundo o post, a arquitetura foi apresentada pelo Serpro (a empresa pública de tecnologia do governo federal) em dezembro de 2026, e o projeto prevê 110 bilhões de registros por ano, 3.488 por segundo, com integração entre notas, pagamentos e apuração. O 4,4 petabytes por ano é uma estimativa do próprio autor, "em tese", e a inteligência artificial aparece no diagrama como "prevista", sem data. O post termina pedindo que o contador escolha um cliente, estude a regra, teste uma conciliação e meça o resultado. Este kit é esse primeiro exercício. Ele não é do autor nem do Serpro. <a href="https://www.instagram.com/p/DhAOznGn_NV/" target="_blank" rel="noopener">Post original no Instagram</a>.</p>
 <p class="analogia"><b>Como no dia a dia:</b> conferir a conta do mercado com a nota na mão. Você não desconfia do caixa; só quer ver se o que está no papel é o que foi cobrado, e ser avisado quando um item não bate.</p>
 </div></div></section>
 
@@ -389,9 +390,9 @@
 </div></section>
 
 <section id="jeitos"><div class="wrap">
-<p class="kicker">Os 3 alertas</p>
+<p class="kicker">Os 3 tipos de aviso</p>
 <h2>Dinheiro a mais, dinheiro parado ou diferença: o que cada aviso quer dizer</h2>
-<p class="sub">Cada animação abaixo é uma conferência do exemplo fictício que acompanha o kit, linha por linha. Os números são inventados.</p>
+<p class="sub">Cada animação abaixo é uma conferência do exemplo fictício que acompanha o kit, linha por linha. Os números são inventados. Com o limite de R$ 100 do exemplo, só o documento duplicado dispara alerta (o sino); os outros dois tipos aparecem no relatório como aviso, sem sino.</p>
 <div class="jeitos-l">
 <article class="jeito-l">
 <div class="scan" data-cena="4"><div class="ctl"><span>Exemplo: documento N007</span><button data-btn="" type="button">Pausar</button></div>
@@ -402,7 +403,7 @@
 <p class="ver ruim" data-at="3">Total lançado: R$ 60. O Fisco mostra R$ 30.</p>
 <p class="ver ruim" data-at="4">🔔 duplicado: R$ 30 a mais</p></div>
 <div class="jl-txt">
-<p class="num">Alerta 1</p>
+<p class="num">Aviso 1</p>
 <h3>Dinheiro a mais</h3>
 <p class="bom">Você lançou mais crédito do que o Fisco mostra.</p>
 <p>São duas regras: <code>duplicado</code> (o mesmo documento entrou duas vezes) e <code>credito_a_mais</code> (o valor lançado passa do que o extrato mostra). As duas sempre viram alerta, mesmo com valor pequeno, porque crédito a mais é o que dá problema.</p>
@@ -417,9 +418,9 @@
 <tr data-at="2"><td>N009</td><td>não lançou</td><td>disponível R$ 90</td></tr>
 </tbody></table>
 <p class="ver" data-at="3">R$ 170 que o Fisco mostra e ninguém lançou.</p>
-<p class="ver bom" data-at="4">crédito_pendente + falta_no_cliente</p></div>
+<p class="ver bom" data-at="4">credito_pendente + falta_no_cliente (sem sino: abaixo de R$ 100)</p></div>
 <div class="jl-txt">
-<p class="num">Alerta 2</p>
+<p class="num">Aviso 2</p>
 <h3>Dinheiro parado</h3>
 <p class="bom">O Fisco mostra um crédito que você ainda não lançou.</p>
 <p>São as regras <code>credito_pendente</code> (você lançou o documento, mas com crédito menor) e <code>falta_no_cliente</code> (o documento está no extrato e não está na sua planilha). Só viram alerta quando o valor passa do limite que você escolhe no arquivo de configuração.</p>
@@ -436,7 +437,7 @@
 </tbody></table>
 <p class="ver" data-at="4">Três jeitos de não bater, e nenhum é crédito a mais.</p></div>
 <div class="jl-txt">
-<p class="num">Alerta 3</p>
+<p class="num">Aviso 3</p>
 <h3>Diferença</h3>
 <p class="bom">Os dois lados falam do mesmo documento, mas contam diferente.</p>
 <p>As regras são <code>valor_divergente</code>, <code>data_divergente</code> e <code>falta_no_fisco</code>. A data nunca vira alerta sozinha, porque um dia de diferença costuma ser registro, não erro. As outras duas passam a alertar acima do limite.</p>
@@ -450,7 +451,7 @@
 <thead><tr><th></th><th>Dinheiro a mais</th><th>Dinheiro parado</th><th>Diferença</th></tr></thead>
 <tbody>
 <tr><th>Quando aparece</th><td>documento repetido ou crédito acima do extrato</td><td>crédito menor que o do Fisco, ou documento só no extrato</td><td>valor ou data diferentes, ou documento só no escritório</td></tr>
-<tr><th>Vira alerta</th><td>sempre</td><td>acima do limite</td><td>valor e falta: acima do limite; data: nunca</td></tr>
+<tr><th>Dispara alerta (sino)</th><td>sempre</td><td>só se passar do limite</td><td>valor e falta: acima do limite; data: nunca</td></tr>
 <tr><th>O que fazer</th><td>corrigir o lançamento</td><td>ver se o crédito é aproveitável</td><td>conferir o documento original</td></tr>
 </tbody>
 </table>
@@ -467,7 +468,7 @@
 <div class="bloco">
 <h3>O que ele faz</h3>
 <p>Mostra o método: escrever a regra, transformar em teste e ligar a um alerta. Você troca as planilhas de exemplo pelas do seu cliente, no seu computador.</p>
-<p class="medido">Os dados reais ficam fora do Git, só na sua máquina.</p>
+<p class="medido">Os dados reais ficam só no seu computador, nunca no GitHub.</p>
 </div>
 <div class="bloco">
 <h3>O que ele não faz</h3>
@@ -507,7 +508,7 @@
 <div class="bloco">
 <h3>Você precisa de</h3>
 <ul class="lista sim">
-<li><div><strong>Um computador com Python 3.9 ou mais novo.</strong><span>Python é a linguagem em que o kit foi escrito. Quase sempre já vem no Linux; no Mac e no Windows pode ser preciso instalar, e a sua IA faz isso com o seu sim. Testado só em Linux, em 21/12/2026.</span></div></li>
+<li><div><strong>Um computador com Python 3.12.</strong><span>Python é a linguagem em que o kit foi escrito. Quase sempre já vem no Linux; no Mac e no Windows pode ser preciso instalar, e a sua IA faz isso com o seu sim. Foi testado só com o 3.12, em Linux, em 21/12/2026; versões mais novas devem servir, mas não foram testadas.</span></div></li>
 <li><div><strong>Duas planilhas em CSV.</strong><span>CSV é uma planilha salva como texto simples; o Excel exporta nesse formato. As colunas estão na especificação.</span></div></li>
 <li><div><strong>Nada mais.</strong><span>Sem internet, sem conta, sem serviço pago. O kit é grátis.</span></div></li>
 </ul>
@@ -527,7 +528,7 @@
 <p class="kicker">Na prática</p>
 <h2>Para começar, cole este pedido na sua IA</h2>
 <ol class="tres">
-<li><p>Abra o Claude Code ou o Codex numa pasta sua.</p></li>
+<li><p>Abra o Claude Code ou o Codex numa pasta sua. Não tem nenhum dos dois? Peça a quem cuida do seu computador para seguir os passos do README; o resultado é o mesmo.</p></li>
 <li><p>Cole o pedido. A IA lê o kit e explica, em linguagem simples, o que ele faz e o que não faz.</p></li>
 <li><p>Diga sim. Depois leia o relatório do exemplo e peça para trocar as planilhas pelas do seu cliente.</p></li>
 </ol>
@@ -541,7 +542,7 @@
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>Quer ver sem instalar?</h3><p class="mut">Os três alertas acima mostram o exemplo do kit passo a passo. Uma versão online não existe.</p></div>
+<div class="bloco"><h3>Quer ver sem instalar?</h3><p class="mut">Os três tipos de aviso acima mostram o exemplo do kit passo a passo. Uma versão online não existe.</p></div>
 <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: você baixa o repositório. O repositório é <a href="https://github.com/inematds/confere-credito" target="_blank" rel="noopener">github.com/inematds/confere-credito</a>.</p></div>
 <div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos e os arquivos estão no <a href="https://github.com/inematds/confere-credito/blob/main/README.md" target="_blank" rel="noopener">README</a>. Para montar do zero, veja o <a href="https://github.com/inematds/confere-credito/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
@@ -560,7 +561,7 @@
 <div class="numeros">
 <div class="numero"><b>11 de 11</b><span>testes automáticos passando em 21/12/2026: cada regra da especificação, o exemplo completo (7 divergências, 1 alerta), a recusa de linha inválida e o aviso por comando.</span></div>
 <div class="numero"><b>7</b><span>divergências que o exemplo fictício produz, entre elas um documento lançado em duplicidade e um crédito de R$ 80 que ninguém lançou.</span></div>
-<div class="numero"><b>110 bi</b><span>registros por ano, segundo o post de Roberto Dias Duarte citando a apresentação do Serpro. Não conferi na fonte original.</span></div>
+<div class="numero"><b>110 bi</b><span>registros por ano, segundo o post de Roberto Dias Duarte citando a apresentação do Serpro. O kit não conferiu esse número na apresentação original.</span></div>
 <div class="numero"><b>4,4 PB</b><span>por ano: estimativa do próprio autor do post, "em tese", a partir de cerca de 40 KB por registro.</span></div>
 </div>
 <p class="sub" style="font-size:.93rem">Fontes: post de Roberto Dias Duarte no Instagram (link no resumo); testes na pasta tests do kit. Este kit não é oficial e não tem relação com o Serpro nem com a Receita.</p>
@@ -582,7 +583,7 @@
 <section class="fecho"><div class="wrap">
 <h2>Quem confere o que o Fisco mostra para o seu cliente?</h2>
 <p>O kit Confere Crédito é grátis no inema.club, direto na internet.</p>
-<div class="cta"><a class="btn" href="#jeitos">Ver os 3 alertas</a></div>
+<div class="cta"><a class="btn" href="#jeitos">Ver os 3 tipos de aviso</a></div>
 <p class="tresv"><a href="https://github.com/inematds/confere-credito/blob/main/README.md" target="_blank" rel="noopener">README</a> · <a href="https://github.com/inematds/confere-credito/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir do zero (playbook)</a> · <a href="https://github.com/inematds/confere-credito" target="_blank" rel="noopener">O kit no GitHub</a></p>
 </div></section>
 
