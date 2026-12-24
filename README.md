@@ -34,6 +34,24 @@ Baixe https://github.com/inematds/confere-credito, rode os testes e a conferênc
 | `credito_a_mais` | você lançou mais crédito do que o Fisco mostra | sempre |
 | `duplicado` | o mesmo documento foi lançado mais de uma vez | sempre |
 
+## O que vem no kit
+
+Este kit serve para você conferir se os créditos lançados para o cliente batem com o extrato do Fisco e ver, num relatório, cada ponto que não bate. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Conferência das planilhas](confere.py)**: compara os lançamentos do escritório com o extrato, documento por documento, e aponta sete tipos de divergência.
+- **[Relatório com alertas](confere.py)**: mostra as divergências por tipo, com documento, valor e motivo, e põe um sino nas que viram alerta.
+- **[Aviso automático](confere.py)**: roda um comando escolhido por você a cada alerta, como anotar o caso numa lista. E-mail e WhatsApp não vêm prontos.
+- **[Especificação das regras](SPEC.md)**: explica em uma tabela o que conta como divergência, quando vira alerta e quais colunas a planilha precisa ter.
+- **[Ajustes de tolerância e alerta](config.json)**: guarda a diferença de valor e de dias aceita sem registrar divergência e o valor que faz certas divergências virarem alerta.
+
+**O que vem junto**
+
+- **[Playbook para construir do zero](PLAYBOOK.md)**: ensina a montar o kit em nove passos, com pedidos prontos para a sua IA e uma conferência em cada passo.
+- **[Planilhas de exemplo](dados/exemplo)**: traz dois arquivos inventados, do escritório e do Fisco, que geram sete divergências e um alerta para você treinar.
+- **[Testes das regras](tests/test_confere.py)**: confere com 11 testes se as regras e o exemplo continuam dando o resultado esperado depois de uma mudança.
+
 ## O processo, do início ao fim
 
 1. ⚙️ Baixar: `git clone https://github.com/inematds/confere-credito && cd confere-credito`

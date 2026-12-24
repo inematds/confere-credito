@@ -34,6 +34,24 @@ Download https://github.com/inematds/confere-credito, run the tests and the samp
 | `credito_a_mais` | You recorded more credit than the tax authority shows | Always |
 | `duplicado` | The same document was recorded more than once | Always |
 
+## What’s in the kit
+
+This kit helps you check whether the tax credits you recorded for a client match the tax authority’s statement and see every discrepancy in a report. Here’s what you get:
+
+**Main components**
+
+- **[Spreadsheet check](confere.py)**: compares the accounting firm’s entries with the tax authority’s statement, one document at a time, and flags seven types of discrepancies.
+- **[Report with alerts](confere.py)**: groups discrepancies by type, shows the document number, amount, and reason for each one, and marks any that trigger an alert with a bell icon.
+- **[Automatic notifications](confere.py)**: runs a command you choose whenever an alert is triggered, such as adding the issue to a list. Email and WhatsApp require separate setup.
+- **[Rule specification (in Portuguese)](SPEC.md)**: uses a table to explain what counts as a discrepancy, when it triggers an alert, and which columns the spreadsheets must include.
+- **[Tolerance and alert settings](config.json)**: stores how much the amounts and dates can differ without being flagged, along with the alert threshold for certain discrepancies.
+
+**What’s included**
+
+- **[Playbook for building the kit from scratch (in Portuguese)](PLAYBOOK.md)**: walks you through building the kit in nine steps, with ready-to-use prompts for your AI assistant and a check at each step.
+- **[Sample spreadsheets](dados/exemplo)**: includes two made-up spreadsheets, one from the accounting firm and one from the tax authority, that produce seven discrepancies and one alert for you to practice with.
+- **[Rule tests](tests/test_confere.py)**: uses 11 tests to verify that the rules and the sample still produce the expected results after a change.
+
 ## The process, from start to finish
 
 1. ⚙️ Download with `git clone https://github.com/inematds/confere-credito && cd confere-credito`

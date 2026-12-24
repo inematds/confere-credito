@@ -34,6 +34,24 @@ Descarga https://github.com/inematds/confere-credito, ejecuta las pruebas y la c
 | `credito_a_mais` | registraste más crédito del que muestra el Fisco | siempre |
 | `duplicado` | el mismo documento se registró más de una vez | siempre |
 
+## Qué incluye el kit
+
+Este kit te ayuda a comprobar si los créditos que registraste para tu cliente coinciden con los del extracto del Fisco y a ver cada diferencia en un informe. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Comparación de las hojas de cálculo](confere.py)**: compara los registros del despacho contable con el extracto del Fisco, documento por documento, e identifica siete tipos de diferencias.
+- **[Informe con alertas](confere.py)**: muestra las diferencias por tipo, con el documento, el importe y el motivo, y marca con una campana las que generan una alerta.
+- **[Aviso automático](confere.py)**: ejecuta un comando que tú eliges cada vez que se genera una alerta, como anotar el caso en una lista. El correo electrónico y WhatsApp requieren configuración.
+- **[Especificación de las reglas (en portugués)](SPEC.md)**: explica en una tabla qué cuenta como diferencia, cuándo genera una alerta y qué columnas debe tener la hoja de cálculo.
+- **[Ajustes de tolerancia y umbral de alerta](config.json)**: guarda la diferencia de importe y de días que aceptas sin que se registre una diferencia, además del umbral a partir del cual ciertas diferencias generan una alerta.
+
+**Qué más incluye**
+
+- **[Manual para crear el kit desde cero (en portugués)](PLAYBOOK.md)**: te guía para crear el kit en nueve pasos, con instrucciones listas para tu IA y una comprobación en cada paso.
+- **[Hojas de cálculo de ejemplo](dados/exemplo)**: incluye dos archivos con datos ficticios, uno del despacho contable y otro del Fisco, que generan siete diferencias y una alerta para que practiques.
+- **[Pruebas de las reglas](tests/test_confere.py)**: comprueba con 11 pruebas que las reglas y el ejemplo sigan dando el resultado esperado después de un cambio.
+
 ## El proceso de principio a fin
 
 1. ⚙️ Descarga el kit con `git clone https://github.com/inematds/confere-credito && cd confere-credito`
