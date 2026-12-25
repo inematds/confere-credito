@@ -34,6 +34,13 @@ Download https://github.com/inematds/confere-credito, run the tests and the samp
 | `credito_a_mais` | You recorded more credit than the tax authority shows | Always |
 | `duplicado` | The same document was recorded more than once | Always |
 
+## How much it costs
+
+The guide and the kit are free. The check runs on your computer, with no AI, no account, and no usage fees. If you want an AI to install, adjust, or build the kit, you use the one you already have, within your plan's limit. For the plan's price, check the official site.
+
+- **🧠 AI:** Optional: downloads the kit, runs the example, helps you swap in your spreadsheets and adjust the thresholds, or builds everything from scratch. Uses your plan's limit.
+- **⚙️ Software, no AI:** Python compares the two spreadsheets, applies the seven rules, generates the report with alerts, and runs the tests. Doesn't use AI.
+
 ## What’s in the kit
 
 This kit helps you check whether the tax credits you recorded for a client match the tax authority’s statement and see every discrepancy in a report. Here’s what you get:

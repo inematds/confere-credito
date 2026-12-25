@@ -34,6 +34,13 @@ Baixe https://github.com/inematds/confere-credito, rode os testes e a conferênc
 | `credito_a_mais` | você lançou mais crédito do que o Fisco mostra | sempre |
 | `duplicado` | o mesmo documento foi lançado mais de uma vez | sempre |
 
+## Quanto custa
+
+O guia e o kit são gratuitos. A conferência roda no seu computador, sem IA, sem conta e sem cobrança por uso. Se quiser que uma IA instale, ajuste ou construa o kit, você usa a que já tem, dentro do limite do seu plano. O preço do plano, confira no site oficial.
+
+- **🧠 IA:** Opcional: baixa o kit, roda o exemplo, ajuda a trocar as planilhas e ajustar os limites, ou constrói tudo do zero. Gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O Python compara as duas planilhas, aplica as sete regras, gera o relatório com alertas e roda os testes. Não gasta IA.
+
 ## O que vem no kit
 
 Este kit serve para você conferir se os créditos lançados para o cliente batem com o extrato do Fisco e ver, num relatório, cada ponto que não bate. Para isso, você recebe:

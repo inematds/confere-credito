@@ -34,6 +34,13 @@ Descarga https://github.com/inematds/confere-credito, ejecuta las pruebas y la c
 | `credito_a_mais` | registraste más crédito del que muestra el Fisco | siempre |
 | `duplicado` | el mismo documento se registró más de una vez | siempre |
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos. La comparación se ejecuta en tu computadora, sin IA, sin cuenta y sin cobro por uso. Si quieres que una IA instale, ajuste o cree el kit, usas la que ya tienes, dentro del límite de tu plan. El precio del plan, consúltalo en el sitio oficial.
+
+- **🧠 IA:** Opcional: descarga el kit, ejecuta el ejemplo, ayuda a cambiar las hojas de cálculo y ajustar los límites, o crea todo desde cero. Gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** Python compara las dos hojas de cálculo, aplica las siete reglas, genera el informe con alertas y ejecuta las pruebas. No gasta IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a comprobar si los créditos que registraste para tu cliente coinciden con los del extracto del Fisco y a ver cada diferencia en un informe. Para eso, recibes lo siguiente:
